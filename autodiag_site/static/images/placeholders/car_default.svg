@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320">
+  <rect width="640" height="320" rx="16" fill="#0b101b"/>
+  <rect x="1" y="1" width="638" height="318" rx="15" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <path d="M135 205 L165 155 Q180 135 210 135 L395 135 Q425 135 445 160 L505 182 Q520 188 520 205 L520 222 L135 222 Z" fill="#172033" stroke="#22d3ee" stroke-width="2"/>
+  <path d="M195 152 L220 120 L380 120 L415 152 Z" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="215" cy="222" r="30" fill="#090d16" stroke="#22d3ee" stroke-width="3"/>
+  <circle cx="215" cy="222" r="12" fill="#1f2937"/>
+  <circle cx="445" cy="222" r="30" fill="#090d16" stroke="#22d3ee" stroke-width="3"/>
+  <circle cx="445" cy="222" r="12" fill="#1f2937"/>
+  <text x="32" y="44" fill="#94a3b8" font-family="monospace" font-size="14">VEHICLE PROFILE · ADD PHOTO TO static/images/cars/</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280">
+  <rect width="640" height="280" rx="16" fill="#0b101b"/>
+  <rect x="1" y="1" width="638" height="278" rx="15" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <circle cx="220" cy="145" r="54" fill="none" stroke="#10b981" stroke-width="14" stroke-dasharray="28 14"/>
+  <circle cx="220" cy="145" r="22" fill="#111827" stroke="#334155" stroke-width="2"/>
+  <rect x="315" y="105" width="160" height="80" rx="10" fill="#172033" stroke="#22d3ee" stroke-width="2"/>
+  <line x1="340" y1="130" x2="450" y2="130" stroke="#94a3b8" stroke-width="3"/>
+  <line x1="340" y1="158" x2="420" y2="158" stroke="#10b981" stroke-width="3"/>
+  <text x="32" y="40" fill="#94a3b8" font-family="monospace" font-size="14">COMPONENT / SPARE PART · ADD PHOTO TO static/images/parts/</text>
+</svg>
